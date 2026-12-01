@@ -15,7 +15,7 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Timber joist floor](modules/balklaag) | NEN-EN 1995-1-1 + NB | ready |
 | [Industrial ground-bearing floor (point loads)](modules/vloer-op-grondslag) | CUR-Aanbeveling 36, NEN-EN 1992-1-1 + NB | draft |
 | [Punching shear (slab on column or pile)](modules/pons) | NEN-EN 1992-1-1 + NB | draft |
-| [Pile-supported industrial floor (FEM, drop panels, strips, shrinkage)](modules/vloer-op-palen) | NEN-EN 1992-1-1 + NB, NEN-EN 1992-3 | draft |
+| [Pile-supported industrial floor (FEM, drop panels, strips, punching, shrinkage)](modules/vloer-op-palen) | NEN-EN 1992-1-1 + NB, NEN-EN 1992-3 | to be checked |
 
 ## Structure
 

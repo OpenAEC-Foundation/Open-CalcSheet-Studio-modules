@@ -76,18 +76,18 @@
     },
     {
       "id": "vloer-op-palen",
-      "versie": "2026.46.4",
+      "versie": "2026.49.0",
       "naam": {
-        "nl": "Bedrijfsvloer op palen (FEM, ponskop, stroken, krimp)",
-        "en": "Pile-supported industrial floor (FEM, drop panels, strips, shrinkage)"
+        "nl": "Bedrijfsvloer op palen (FEM, ponskop, stroken, pons, krimp)",
+        "en": "Pile-supported industrial floor (FEM, drop panels, strips, punching, shrinkage)"
       },
       "omschrijving": {
-        "nl": "Betonvloer op verende palen in een raster, gerekend door Open FEM Studio: een stuk vloer met de vloerrand, als vlakke plaat, met een ponskop boven elke paal, met versterkte stroken over de paalrijen of een combinatie. Volle belasting en schaakbord. De krachtsverdeling (m_x, m_y, m_xy en de doorbuiging) in kleur en in 3D; op negen of tien punten de wapening met het drielagenmodel, met het wringend moment, en de scheurwijdte onder de frequente combinatie (7.3.4); een toelichting op het rekenmodel (lineair-elastisch), en als keuze een controle fysisch niet-lineair (GL+FNL) van het draagvermogen, de staalspanning en de doorbuiging. Daarnaast de momenten per zone, de complete wapening rond een paal in 3D, de paalreacties voor de pons, en krimp met het cementgehalte.",
-        "en": "Concrete floor on elastic piles in a grid, calculated by Open FEM Studio: a floor patch including its edge, as a flat slab, with a drop panel over each pile, with thickened strips along the pile rows, or a combination. Full and pattern loading. The distribution of forces (m_x, m_y, m_xy and the deflection) in colour and in 3D; at nine or ten points the reinforcement with the three-layer model, including the twisting moment, and the crack width under the frequent combination (7.3.4); a statement of the calculation model (linear elastic), and optionally a physically non-linear check (GL+FNL) of the capacity, the steel stress and the deflection. Also the moments per zone, the complete reinforcement around a pile in 3D, the pile reactions for punching, and shrinkage with the cement content."
+        "nl": "Betonvloer op verende palen in een raster, gerekend door Open FEM Studio: een stuk vloer met de vloerrand, als vlakke plaat, met een ponskop boven elke paal, met versterkte stroken over de paalrijen of een combinatie. Volle belasting en schaakbord. De krachtsverdeling (m_x, m_y, m_xy en de doorbuiging) in kleur en in 3D; op negen of tien punten de wapening met het drielagenmodel, met het wringend moment, en de scheurwijdte onder de frequente combinatie (7.3.4); een toelichting op het rekenmodel (lineair-elastisch), en als keuze een controle fysisch niet-lineair (GL+FNL) van het draagvermogen, de staalspanning en de doorbuiging, met de wapening per zone op de niet-lineaire verdeling. Daarnaast de momenten per zone, de complete wapening rond een paal in 3D, de paalreacties, de pons bij de binnen-, rand- en hoekpaal (6.4, ρ_l gemiddeld over de paalbreedte plus 3d aan weerszijden) met ponswapening, en krimp met het cementgehalte.",
+        "en": "Concrete floor on elastic piles in a grid, calculated by Open FEM Studio: a floor patch including its edge, as a flat slab, with a drop panel over each pile, with thickened strips along the pile rows, or a combination. Full and pattern loading. The distribution of forces (m_x, m_y, m_xy and the deflection) in colour and in 3D; at nine or ten points the reinforcement with the three-layer model, including the twisting moment, and the crack width under the frequent combination (7.3.4); a statement of the calculation model (linear elastic), and optionally a physically non-linear check (GL+FNL) of the capacity, the steel stress and the deflection, with the reinforcement per zone on the non-linear distribution. Also the moments per zone, the complete reinforcement around a pile in 3D, the pile reactions, punching shear at the interior, edge and corner pile (6.4, ρ_l averaged over the pile width plus 3d on each side) with punching reinforcement, and shrinkage with the cement content."
       },
       "categorie": "beton",
-      "status": "concept",
-      "gepubliceerd": false,
+      "status": "controleren",
+      "gepubliceerd": true,
       "normen": [
         "NEN-EN 1990 + NB",
         "NEN-EN 1991-1-1 + NB",
@@ -98,7 +98,7 @@
       "map": "modules/vloer-op-palen",
       "blad": "vloer-op-palen.cpd",
       "beeld": "beeld.webp",
-      "minimaleAppVersie": "2026.46.0"
+      "minimaleAppVersie": "2026.48.1"
     }
   ]
 }
