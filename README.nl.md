@@ -11,6 +11,7 @@ catalogus (`index.json`) op en installeert modules via het extensiebeheer.
 | Module | Norm | Status |
 |---|---|---|
 | [Balklaag (houten vloerbalken)](modules/balklaag) | NEN-EN 1995-1-1 + NB | gereed |
+| [Bedrijfsvloer op palen (FEM, ponskop, stroken, pons, krimp)](modules/vloer-op-palen) | NEN-EN 1992-1-1 + NB, NEN-EN 1992-3 | controleren |
 
 ## Opbouw
 
@@ -33,7 +34,16 @@ node scripts/controleer.mjs              # metadata, bestanden en index.json
 node scripts/controleer.mjs --schrijf    # index.json opnieuw maken
 node scripts/controleer.mjs --app <pad naar de app-repository>
                                          # ook elk blad doorrekenen (Node 24)
+node scripts/fem-antwoorden.mjs --app <pad naar de app-repository>
+                                         # de antwoorden van Open FEM Studio
+                                         # vastleggen (modules met @fem of @kern)
 ```
+
+Een blad met een `@fem`-blok laat de plaat door Open FEM Studio rekenen, een
+`@kern`-blok een rekentool daarvan (het drielagenmodel, de scheurwijdte). Zo'n
+module heeft varianten in `test/varianten.json` met hun verwachte uitkomsten, en
+per variant de antwoorden van FEM Studio in `test/<naam>.json.gz`: de controle
+rekent de varianten daarmee door, zonder FEM Studio.
 
 Bij elke pull request draait dezelfde controle op GitHub, inclusief het
 doorrekenen van elk blad met de rekenkern van de app.
