@@ -200,7 +200,7 @@ eruit.
 **Verder:** de bijleg boven (zo lang als de kolomstrook meer vraagt dan het net boven,
 plus d en de verankeringslengte, en minstens c/2 + 2d + l_bd aan elke kant van de paal,
 zodat hij voor de pons meetelt), de complete wapening rond een binnenpaal in 3D, de
-paalreacties (ook te gebruiken in de module Pons: `#1.R_binnen`, `R_rand`, `R_hoek`, `R_paal`), het piekmoment boven de
+paalreacties (ook te gebruiken in een ander blad: `#1.R_binnen`, `R_rand`, `R_hoek`, `R_paal`), het piekmoment boven de
 binnenpaal begrensd op een vijfde van de paalreactie (m ≤ R/5 per meter) en getoetst met het
 net boven en de bijleg, en krimp:
 de vrije krimp volgens NEN-EN 1992-1-1 bijlage B en ACI 209R-92 en de verkorting over de
